@@ -1,0 +1,8 @@
+WebTesting\pageobjects\productCatalogue.class
+WebTesting\AbstractComponent\AbctractComponent.class
+WebTesting\pageobjects\confirmationPage.class
+WebTesting\pageobjects\checkOutPage.class
+WebTesting\pageobjects\orderPage.class
+WebFramework\resources\ExtentReporterNG.class
+WebTesting\pageobjects\cartPage.class
+WebTesting\pageobjects\LandingPage.class

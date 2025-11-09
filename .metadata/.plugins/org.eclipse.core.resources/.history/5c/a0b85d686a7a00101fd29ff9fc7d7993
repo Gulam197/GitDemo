@@ -1,0 +1,23 @@
+package practice_Array;
+
+public class fibonacci {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub 0,1-->0+1=1
+		int a=0;
+		int b=1;
+		int sum=a+b;
+		int fib=0;
+		
+		for(int i=0;i<=5;i++) {
+			
+			a=b;
+			b=sum;
+			fib=a+b;
+		}
+		
+		System.out.println(fib);
+
+	}
+
+}

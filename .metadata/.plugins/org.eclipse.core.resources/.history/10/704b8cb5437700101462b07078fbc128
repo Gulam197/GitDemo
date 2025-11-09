@@ -1,0 +1,31 @@
+package practice;
+
+public class NoPresentInArray {
+
+	public static void main(String[] args) {
+		// to check the given no is present or not in an array list
+		
+		int arr[] = {3,4,5,6,8,10,50};
+		int no=10;
+		boolean isInArray = false;
+		
+		for(int e:arr)
+		{
+			if(no==e)
+			{
+				isInArray=true;
+			}
+		}
+		
+		if(isInArray)
+		{
+			System.out.println("No. is Present!");
+		}
+		else
+		{
+			System.out.println("Not Present!");
+		}
+
+	}
+
+}
